@@ -1,70 +1,56 @@
-# Getting Started with Create React App
+# Macro Tracker
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple and intuitive macro tracking application built with React.js that helps users calculate their daily nutrition needs based on their personal information and fitness goals.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- **Personal Information Input**: Gender, height, weight, age
+- **Activity Level Selection**: From sedentary to very active
+- **Goal Setting**: Lose weight, maintain weight, or gain weight
+- **Macro Calculations**: Automatic calculation of daily calories, protein, fat, and carbs
+- **Meal Recommendations**: Suggests optimal number of meals per day
+- **Clean UI**: Orange and black color theme with responsive design
 
-### `npm start`
+## How It Works
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+1. Enter your personal information (gender, height, weight, age)
+2. Select your activity level
+3. Choose your fitness goal
+4. Click "Calculate My Macros" to get your personalized nutrition plan
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Calculations
 
-### `npm test`
+The app uses the Mifflin-St Jeor Equation to calculate your Basal Metabolic Rate (BMR) and adjusts it based on your activity level to determine your Total Daily Energy Expenditure (TDEE). It then adjusts your calorie target based on your goal:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **Lose Weight**: TDEE - 500 calories (1lb/week loss)
+- **Maintain Weight**: TDEE (no change)
+- **Gain Weight**: TDEE + 500 calories (1lb/week gain)
 
-### `npm run build`
+### Macro Distribution
+- **Protein**: 1.6g per kg of body weight
+- **Fat**: 25% of total calories
+- **Carbs**: Remaining calories after protein and fat
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Getting Started
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+2. Start the development server:
+   ```bash
+   npm start
+   ```
 
-### `npm run eject`
+3. Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Future Enhancements
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+This is a foundation for a larger fitness app. Future features could include:
+- Food logging and tracking
+- Meal planning
+- Progress tracking
+- Social features
+- Integration with fitness trackers
+- Recipe suggestions based on macro goals
